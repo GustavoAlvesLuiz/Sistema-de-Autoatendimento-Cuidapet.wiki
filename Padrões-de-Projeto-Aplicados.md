@@ -1,1 +1,0 @@
-* Singleton: A classe Sistema foi implementada usando o padrão Singleton. Isso garante que exista apenas uma instância dos contadores globais (faturamento e número de clientes) durante toda a execução do programa, mantendo um estado consistente e centralizado.
